@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>San Valentín Wrapped ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="start-screen" onclick="startExperience()">
+  <h1>❤️ Nuestro Wrapped ❤️</h1>
+  <p>Toca para comenzar</p>
+</div>
+
+<div class="progress-bar">
+  <div class="progress"></div>
+</div>
+
+<div class="hearts"></div>
+
+<div class="app">
+
+  <!-- 1 -->
+  <div class="slide active">
+    <h2>💘 Nuestra Historia</h2>
+    <p>San Valentín Edition</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="slide">
+    <h2>⏳ Tiempo Juntos</h2>
+    <div id="counter" class="big"></div>
+  </div>
+
+  <!-- 3 -->
+  <div class="slide">
+    <h2>📊 Estadísticas del Amor</h2>
+    <div class="stat"><p>Risas</p><div class="bar"><div class="fill w95"></div></div></div>
+    <div class="stat"><p>Besos</p><div class="bar"><div class="fill w100"></div></div></div>
+    <div class="stat"><p>Abrazos</p><div class="bar"><div class="fill w98"></div></div></div>
+  </div>
+
+  <!-- 4 CARRUSEL -->
+  <div class="slide">
+    <h2>📸 Nuestros Momentos</h2>
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+      </div>
+    </div>
+    <p>Desliza 👉</p>
+  </div>
+
+  <!-- 5 ESCANER -->
+  <div class="slide">
+    <h2>🖐 Escáner de Compatibilidad</h2>
+    <div class="scanner" onclick="startScan()">
+      <div class="fingerprint">🖐</div>
+      <div class="scan-line"></div>
+    </div>
+    <div id="scanResult"></div>
+  </div>
+
+  <!-- 6 FINAL -->
+  <div class="slide final">
+    <h2>💖 Por 365 días más...</h2>
+    <h1>¿Querés ser mi San Valentín?</h1>
+    <button id="yesBtn">Sí 💘</button>
+    <button id="noBtn">No 😅</button>
+  </div>
+
+</div>
+
+<audio id="bg-music" autoplay>
+  <source src="/audio/dardos.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
